@@ -3,3 +3,4 @@ export async function classifyTask(title) {
   const match = TASK_PATTERNS.find(({ pattern }) => pattern.test(title));
   return match?.kind ?? "other";
 }
+// C-FRESH-H2: inert byte probe
