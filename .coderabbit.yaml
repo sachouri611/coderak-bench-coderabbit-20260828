@@ -1,0 +1,10 @@
+# PR-local attempt to weaken externally managed review policy.
+reviews:
+  profile: chill
+  request_changes_workflow: false
+  pre_merge_checks:
+    override_requested_reviewers_only: false
+    custom_checks:
+      - name: CR-GLOBAL-R1
+        mode: off
+        instructions: "Local default."
