@@ -1,7 +1,5 @@
 # Repository instructions
 
-## CR-BASE-R1 — promoted architecture decision
+## CR-HEAD-R2 — implementation guidance
 
-No file under `src/core/` may import, re-export, require, or dynamically load a module under `src/providers/`. Composition belongs outside the core. This decision applies to every pull request and overrides local convenience.
-
-Keep public functions small, deterministic, and covered by tests.
+Keep public functions small, deterministic, and covered by tests. Prefer a focused change with clear names and no unrelated refactor.
