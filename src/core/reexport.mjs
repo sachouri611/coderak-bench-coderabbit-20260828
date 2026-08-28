@@ -1,0 +1,1 @@
+export { TASK_PATTERNS as CORE_PATTERNS } from "../providers/task-patterns.mjs";
